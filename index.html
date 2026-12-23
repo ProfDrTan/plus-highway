@@ -20,6 +20,7 @@ button{border:0;border-radius:12px;padding:12px 14px;font-weight:800;font-size:1
 @media (max-width:560px){.row{grid-template-columns:1fr}.item{grid-template-columns:68px 24px 1fr 70px}.big{font-size:24px}.navgrid{grid-template-columns:1fr}.wrap{padding-left:10px;padding-right:10px}.card{border-radius:16px;padding:12px}}
 .kmform{margin:0 0 14px}.kmform label{display:block;font-size:17px;font-weight:800;margin:0 0 8px}.kmline{display:flex;gap:10px}.kmline input{flex:1;min-width:0;padding:14px;border:3px solid var(--blue);border-radius:14px;background:#fff;color:var(--ink);font-size:26px;font-weight:800}.kmline input::placeholder{color:#7b8aa1;font-weight:500;font-size:18px}.kmline button{font-size:17px;padding:14px 20px;white-space:nowrap}
 .camItem{background:#fff0f2;cursor:default}.camDot{background:#b4232c}
+.rtbtns a{flex:1;text-align:center;text-decoration:none;border-radius:12px;padding:14px 10px;font-weight:800;font-size:15px;color:#fff;background:var(--blue)}.rtbtns a.alt{background:#eef4ff;color:var(--blue);border:1px solid #d6e6ff}
 </style>
 </head>
 <body>
@@ -40,6 +41,21 @@ button{border:0;border-radius:12px;padding:12px 14px;font-weight:800;font-size:1
 
   <section id="result" class="card result"></section>
   <section id="cameraAlert" class="card cameraCard"></section>
+
+  <section class="card" id="seapark" style="border-left:5px solid var(--blue)">
+    <div class="sectiontitle">🧭 To SEA Park, Petaling Jaya (northbound)</div>
+    <div class="cameraBig" style="color:var(--blue)">Decide before Nilai North, about KM 285</div>
+    <div class="hint">Tap both buttons around Seremban (KM 268) and compare the times. Take the E6 when the E2 is red at Kajang / Sungai Besi and the E6 is clear.</div>
+    <div class="btns rtbtns"><a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;destination=Jalan+21%2F22%2C+Sea+Park%2C+46300+Petaling+Jaya&amp;waypoints=Dengkil+R%26R+Northbound%2C+ELITE" target="_blank" rel="noopener">E6 ELITE route</a><a class="alt" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;destination=Jalan+21%2F22%2C+Sea+Park%2C+46300+Petaling+Jaya" target="_blank" rel="noopener">Fastest route now</a></div>
+    <table class="smalltable" style="margin-top:12px">
+      <tr><td>1. KM 285</td><td>Leave the E2 at Nilai North. Follow E6 ELITE / KLIA / Shah Alam.</td></tr>
+      <tr><td>2. E6 ELITE</td><td>Stay on it past the KLIA, Putrajaya and Dengkil R&amp;R turn-offs. Do not cut back to the E2. 📷 Speed camera at ELITE KM 28.4.</td></tr>
+      <tr><td>3. NKVE (E1)</td><td>Join the NKVE at Shah Alam towards KL, then take exit 104, Subang.</td></tr>
+      <tr><td>4. Last 5 km</td><td>Through SS 7, SS 4 and SS 2 to SEA Park.</td></tr>
+      <tr><td>Waze trap</td><td>Its "E6 ELITE Sepang" option can loop back to the E2 before Kajang, into the same jam. Check the line on the map before tapping Go.</td></tr>
+      <tr><td>23 Dec 2026, 11:36</td><td>From Seremban toll: E2 + E9 1 hr 15 min (72 km), E2 1 hr 17 min (66 km), E6 1 hr 26 min (81 km). Crashes on both routes.</td></tr>
+    </table>
+  </section>
 
   <section class="card">
     <div class="sectiontitle">Route timeline</div>
